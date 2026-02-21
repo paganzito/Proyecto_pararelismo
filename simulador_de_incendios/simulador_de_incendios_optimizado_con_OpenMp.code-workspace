@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../simulador_de_incendios_optimizado_con_OpenMp"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Proyecto_secuencial"
+		}
+	],
+	"settings": {}
+}
